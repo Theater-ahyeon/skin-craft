@@ -6,6 +6,31 @@
 
 Skin Craft helps agents customize project frontends across websites, dashboards, commerce and tools, with or without reference images. It connects source-aware design, optional image generation, real component implementation and runtime verification while preserving the project's stack and behavior.
 
+<!-- theater-ahyeon-readme-refresh: 2026-12-19 -->
+
+## At a glance
+
+Agent skill for reference-to-code frontends: AI-generated UI assets, custom themes, real component integration and browser verification.
+
+| | |
+| --- | --- |
+| Primary technology | Project repository |
+| Default branch | `main` |
+| Local start | `See the sections below for the project-specific entry point.` |
+
+### Repository map
+
+```text
+LICENSE
+README.md
+tests/
+```
+
+### Documentation
+
+Continue with [LICENSE](LICENSE).
+
+---
 ## 使用
 
 克隆本仓库，将 [.agents/skills/skin-craft](.agents/skills/skin-craft) **整个目录**放到所用 Agent 的 skill 目录。Codex 可安装到 `~/.codex/skills/skin-craft/`，也可保留工作区的 `.agents/skills/skin-craft/`，具体发现方式以宿主为准。新会话加载后调用：
